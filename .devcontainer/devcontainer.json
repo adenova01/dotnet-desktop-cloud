@@ -1,0 +1,17 @@
+{
+  "name": "Ubuntu VNC Desktop",
+  "image": "://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-features:1": {
+      "version": "latest",
+      "audiopipewire": true
+    }
+  },
+  "forwardPorts":,
+  "portsAttributes": {
+    "6080": {
+      "label": "Desktop GUI",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
